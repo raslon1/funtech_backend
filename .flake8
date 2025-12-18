@@ -1,0 +1,38 @@
+[flake8]
+# Match Black's default line length
+max-line-length = 120
+
+# Ignore errors that conflict with Black formatter
+# E203: Whitespace before ':'
+# E266: Too many leading '#' for block comment
+# E501: Line too long (handled by Black)
+# W503: Line break occurred before binary operator
+ignore = E203, E266, E501, W503, F401
+
+# Exclude directories and files
+exclude =
+    .git,
+    __pycache__,
+    venv/,
+    .venv/,
+    env/,
+    .env,
+    alembic/,
+    .tox,
+    .eggs,
+    *.egg,
+    migrations/,
+    logs/
+
+# Per-file ignores
+per-file-ignores =
+    __init__.py:F401
+
+# Maximum cyclomatic complexity
+max-complexity = 10
+
+# Show source code in output
+show-source = True
+
+# Count total errors
+statistics = True
